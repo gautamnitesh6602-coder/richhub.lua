@@ -1,0 +1,2 @@
+# richhub.lua
+my script 
